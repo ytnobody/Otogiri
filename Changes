@@ -2,7 +2,7 @@ Revision history for Perl extension Otogiri
 
 {{$NEXT}}
 
-0.25 2026-12-02T08:17:08Z
+0.26 2026-12-02T08:47:04Z
 
     - security fix: reject table/column identifiers that aren't a plain
       name in select/single/insert/update/delete, to prevent SQL
