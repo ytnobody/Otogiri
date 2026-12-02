@@ -2,6 +2,11 @@ Revision history for Perl extension Otogiri
 
 {{$NEXT}}
 
+    - security fix: reject table/column identifiers that aren't a plain
+      name in select/single/insert/update/delete, to prevent SQL
+      injection via an untrusted table or column name.
+    - CI migrated from Travis CI to GitHub Actions.
+
 0.24 2025-09-29T08:34:31Z
     - Added an auto disconnect feature: $otogiri->disconnect() be called when $otogiri to be undef.
 
